@@ -1,0 +1,4 @@
+node_modules/
+.env
+nonprofit.db
+.DS_Store
